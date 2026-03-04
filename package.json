@@ -10,7 +10,7 @@
     "cheerio": "1.0.0-rc.3",
     "dotenv": "8.2.0",
     "restify": "8.5.1",
-    "underscore": "1.10.2"
+    "underscore": "1.13.8"
   },
   "devDependencies": {
     "@babel/cli": "7.0.0",
